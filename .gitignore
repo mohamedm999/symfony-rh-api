@@ -1,0 +1,29 @@
+###> symfony/framework-bundle ###
+/.env.local
+/.env.local.php
+/.env.*.local
+/config/secrets/prod/prod.decrypt.private.pem
+/public/bundles/
+/var/
+/vendor/
+###< symfony/framework-bundle ###
+
+###> phpunit/phpunit ###
+/phpunit.xml
+###< phpunit/phpunit ###
+
+###> JWT keys ###
+/config/jwt/private.pem
+/config/jwt/public.pem
+###< JWT keys ###
+
+###> Project files (not for GitHub) ###
+push.sh
+push.ps1
+ENTRETIEN.md
+.env
+###< Project files ###
+
+.DS_Store
+*.swp
+*.swo
